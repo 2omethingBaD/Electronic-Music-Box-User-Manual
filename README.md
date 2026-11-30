@@ -19,6 +19,7 @@ Thank you for choosing our Electronic Music Box! This music box is designed to p
 1. **Powering On the Music Box**
    - Locate the power button on the back of the box (right side).
    - Press the button once. The yellow LED will turn on, indicating the box is powered on.
+   - Press the reset button to begin audio playback.
 
 2. **Playing Audio**
    - Open the lid to start the audio.
